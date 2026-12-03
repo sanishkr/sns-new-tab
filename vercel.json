@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "yarn install --frozen-lockfile",
+  "buildCommand": "yarn build",
+  "outputDirectory": "build/chrome-mv3-prod",
+  "rewrites": [{ "source": "/", "destination": "/newtab.html" }]
+}
