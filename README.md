@@ -2,6 +2,8 @@
 
 A beautiful Chrome extension that replaces your default new tab page with a modern, customizable interface built with Plasmo and Tailwind CSS.
 
+🔗 **Live preview:** [sns-new-tab.sanish.me](https://sns-new-tab.sanish.me)
+
 ## Features
 
 - 🕒 **Real-time Clock** - Live time display with elegant formatting
